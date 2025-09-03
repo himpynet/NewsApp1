@@ -7,7 +7,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    url = "https://newsapi.org/v2/top-headlines?country=us&apiKey=7a2210d4e71141cd9f3207e3b13b3873"
+    url = "https://newsapi.org/v2/top-headlines?country=us&apiKey=5a3354d3r51454fd4x4567d5v34v4321"
     r = requests.get(url).json()
     
     news = {
